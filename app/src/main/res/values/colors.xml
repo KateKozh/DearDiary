@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="light">#F2AEC7</color>
+    <color name="back">#F2E9EB</color>
+    <color name="grey">#DEC1D0</color>
+    <color name="prim">#F379A2</color>
+</resources>
